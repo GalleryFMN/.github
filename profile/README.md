@@ -50,7 +50,7 @@ Over time you will find:
 | LinkedIn | [Gallery FMN](https://www.linkedin.com/company/galleryfmn/) |
 | Instagram | [@galleryfmn](https://instagram.com/galleryfmn) |
 | X | [@GalleryFMN](https://x.com/GalleryFMN) |
-| Email | [gallery.forgetmenot@gmail.com](mailto:gallery.forgetmenot@gmail.com) |
+| Email | [hello@gfmn.art](mailto:hello@gfmn.art) |
 | Discord | Join by request through the official email |
 
 ---
